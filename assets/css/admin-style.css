@@ -1,0 +1,18 @@
+/* Custom Styles for Epic Optimize Admin Page */
+.wrap h2.nav-tab-wrapper {
+    margin-bottom: 20px;
+}
+.wrap .nav-tab {
+    padding: 10px 15px;
+}
+.wrap .nav-tab-active {
+    background-color: #f0f0f0;
+    border-bottom-color: #f0f0f0;
+}
+.form-table th {
+    width: 250px; /* Adjust as needed for better alignment */
+}
+/* Ensure color picker field width is consistent */
+.epic-optimize-color-picker {
+    width: 100px !important; /* Adjust width for the color picker */
+}
